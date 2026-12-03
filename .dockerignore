@@ -1,0 +1,16 @@
+# Утилиты хоста — не должны попадать в образы контейнеров
+scripts/
+docs/
+*.md
+.git/
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Системное
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
